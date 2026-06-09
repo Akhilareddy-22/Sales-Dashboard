@@ -35,9 +35,3 @@ The dashboard helps users:
 <img width="1920" height="1080" alt="Screenshot 2026-06-05 234332" src="https://github.com/user-attachments/assets/5f809e31-34ee-4f72-a9bb-dacd68655b55" />
 <img width="1920" height="1080" alt="Screenshot 2026-06-09 000540" src="https://github.com/user-attachments/assets/0b3318b6-7282-4efd-a62b-22f29620ef90" />
 <img width="1920" height="1080" alt="Screenshot 2026-06-09 000559" src="https://github.com/user-attachments/assets/237fe061-7f00-40e4-9424-19d0c6e31476" />
-
-
-
-LinkedIn Post
-
-Built a Sales Performance Dashboard using Excel, VBA, and AI-assisted development. The project demonstrates how AI can accelerate dashboard creation while maintaining strong business analytics and visualization capabilities.
